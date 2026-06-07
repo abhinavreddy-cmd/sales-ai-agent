@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+openai
+qdrant-client
+python-dotenv
+pydantic
+requests
+email-validator
+sqlalchemy
+psycopg2-binary
+snowflake-connector-python
+pydantic-settings
+snowflake-sqlalchemy
+openpyxl
